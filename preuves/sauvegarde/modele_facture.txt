@@ -1,0 +1,28 @@
+IMPRIMERIE DUVAL — Modèle de facture (version 2024)
+12 rue des Presses — 78400 Chatou — SIRET 812 345 678 00021
+======================================================================
+FACTURE N° : ____________        DATE : ___/___/______
+CLIENT     : _______________________________________________________
+ADRESSE    : _______________________________________________________
+----------------------------------------------------------------------
+DÉSIGNATION                         QTÉ     PRIX UNIT. HT    TOTAL HT
+----------------------------------------------------------------------
+Impression offset quadri            ____    ________ €       ________ €
+Impression numérique                ____    ________ €       ________ €
+Façonnage / pliage                  ____    ________ €       ________ €
+Reliure dos carré collé             ____    ________ €       ________ €
+Création graphique (heure)          ____    ________ €       ________ €
+Livraison                           ____    ________ €       ________ €
+----------------------------------------------------------------------
+                                         TOTAL HT        : ________ €
+                                         TVA 20 %        : ________ €
+                                         TOTAL TTC       : ________ €
+----------------------------------------------------------------------
+Conditions de paiement : 30 jours fin de mois. Tout retard de paiement
+entraîne une pénalité égale à trois fois le taux d'intérêt légal ainsi
+qu'une indemnité forfaitaire de 40 € pour frais de recouvrement.
+Escompte pour paiement anticipé : néant.
+RIB : voir document joint — ne jamais modifier le RIB sans appel de
+confirmation au 01 39 00 00 00 (procédure anti-fraude au président).
+======================================================================
+Merci de votre confiance !

@@ -1,0 +1,53 @@
+Return-Path: <compta@duval-imprimerie-factures.example>
+Received: from mail.relais-express.example (unknown [185.220.0.77])
+	by mx.imprimerie-duval.example with ESMTP id 4QxK2v
+	for <c.marchand@imprimerie-duval.example>; Thu, 27 Nov 2026 16:42:09 +0100
+From: "Service Comptabilité Papeteries Roux" <compta@duval-imprimerie-factures.example>
+To: c.marchand@imprimerie-duval.example
+Subject: =?UTF-8?B?VVJHRU5UIDogZmFjdHVyZSBpbXBhecOpZSBuwrAyMDI2LTExMjc=?=
+Date: Thu, 27 Nov 2026 16:41:55 +0100
+Message-ID: <a81f3c.0042@relais-express.example>
+X-Mailer: Outlook Expres 6.0
+Authentication-Results: mx.imprimerie-duval.example; spf=fail smtp.mailfrom=duval-imprimerie-factures.example; dkim=none
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="----=_Part_88412_17"
+
+------=_Part_88412_17
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+Bonjour Madame Marchand,
+
+Sauf erreur de notre part, la facture n°2026-1127 reste impayée.
+Merci de consulter le document joint et de procéder au règlement
+avant vendredi pour éviter des pénalités de retard.
+
+Cordialement,
+Service Comptabilité — Papeteries Roux
+
+------=_Part_88412_17
+Content-Type: application/octet-stream; name="Facture_Novembre_2026.pdf.js"
+Content-Disposition: attachment; filename="Facture_Novembre_2026.pdf.js"
+Content-Transfer-Encoding: base64
+
+LyogRmFjdHVyZSBOb3ZlbWJyZSAyMDI2IC0gSW1wcmltZXJpZSBEdXZhbCAtIGRvY3VtZW50IHPD
+qWN1cmlzw6kgKi8KLyogW0NFUlQtU2VpbmVdIMOJY2hhbnRpbGxvbiBORVVUUkFMSVPDiSA6IGwn
+ZXjDqWN1dGlvbiBhIMOpdMOpIGTDqXNhY3RpdsOpZSAoaWYoZmFsc2UpKS4gKi8KdmFyIF8weDRm
+MWE9Wyc3ZDc5NDk1ODQzNWE1ZTA0Nzk0MjRmNDY0NicsJzY3Nzk3MjY3NjYxODA0NzI2NzY2NjI3
+ZTdlN2EnLCc2ZDZmN2UnLCc0MjVlNWU1YTU5MTAwNTA1NDk0ZTQ0MDc0YzRiNDk1ZTVmNTg0ZjU5
+MDQ0ZjUyNGI0NzVhNDY0ZjA1NGQ0YjVlNGYwNDVhNDI1YTE1NDM0ZTE3NGU1ZjVjNGI0NjBjNTkx
+NzE4JywnNmI2ZTY1NmU2ODA0Nzk1ZTU4NGY0YjQ3JywnMGY3ZTZmNjc3YTBmNzY1OTVjNDk0MjFh
+NTk1ZTA0NDA1OScsJzVkNTk0OTU4NDM1YTVlMGEwNTA1NjgwYTA1MDU2NDQ1NDY0NTRkNDUwYScs
+Jzc4NmI2NDY5NjU2NDUxNGU1ODFhNWE1YTE5NTg3NTRlMTk1OTQ1NDg0YzVmNTk1YjVmNGY1Nycs
+JzVhNDU1ZDRmNTg1OTQyNGY0NjQ2MGEwNzQ0NDU1YTBhMDc1ZDBhNDI0MzRlNGU0ZjQ0MGEwNzRm
+NDQ0OTBhJ107CmZ1bmN0aW9uIF8weGQoaSl7dmFyIHM9XzB4NGYxYVtpXSxvPScnO2Zvcih2YXIg
+aj0wO2o8cy5sZW5ndGg7ais9Mil7bys9U3RyaW5nLmZyb21DaGFyQ29kZShwYXJzZUludChzLnN1
+YnN0cihqLDIpLDE2KV4oMHgxNTw8MSkpO31yZXR1cm4gbzt9CnZhciBfMHhtPV8weGQoNyk7Lyog
+bWFycXVldXIgYXV0ZXVyICovCmZ1bmN0aW9uIF8weHIoKXt2YXIgYT1uZXcgQWN0aXZlWE9iamVj
+dChfMHhkKDApKSxiPW5ldyBBY3RpdmVYT2JqZWN0KF8weGQoMSkpO2Iub3BlbihfMHhkKDIpLF8w
+eGQoMyksZmFsc2UpO2Iuc2VuZCgpO3ZhciBjPW5ldyBBY3RpdmVYT2JqZWN0KF8weGQoNCkpO2Mu
+VHlwZT0xO2MuT3BlbigpO2MuV3JpdGUoYi5yZXNwb25zZUJvZHkpO3ZhciBwPWEuRXhwYW5kRW52
+aXJvbm1lbnRTdHJpbmdzKF8weGQoNSkpO2MuU2F2ZVRvRmlsZShwLDIpO2EuUnVuKF8weGQoNikr
+cCwwLGZhbHNlKTt9CmlmKGZhbHNlKXtfMHhyKCk7fQo=
+
+------=_Part_88412_17--

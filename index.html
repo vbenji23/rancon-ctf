@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rançon — Cellule de crise CERT-Seine</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="logo">RANÇON<small>cellule de crise · CERT-Seine</small></div>
+  <nav class="tabs">
+    <a href="index.html">Enquête</a>
+    <a href="explorer.html">Explorateur blockchain</a>
+    <a href="leak/index.html">Site du gang</a>
+  </nav>
+  <div class="status"><span><span class="pulse"></span>INCIDENT EN COURS</span><span class="score" id="score">0 pts</span></div>
+</header>
+
+<main>
+  <section class="brief">
+    <div class="meta">DOSSIER IR-2026-1128 · Victime : Imprimerie Duval (12 salariés, Chatou) · Ouvert le 28/11/2026 à 08:05</div>
+    <h1>Vendredi, 7 h 52. Plus rien ne s'ouvre.</h1>
+    <p>Jacques Duval arrive à l'atelier et trouve tous les fichiers du serveur renommés en <code>.lynx</code>. Sur le partage, une note : le groupe <b>LYNX</b> réclame 0,85 BTC sous 72 heures et menace de publier 14 Go de données. Les sauvegardes semblent détruites.</p>
+    <p>Tu es l'analyste d'astreinte du <b>CERT-Seine</b>. Ta mission : comprendre comment ils sont entrés, analyser leur malware, <b>récupérer les fichiers sans payer</b>, puis remonter la piste de l'argent. On ne paie jamais.</p>
+    <p class="mono" style="color:var(--dim)">Format des flags : RANCON{...} · Les échantillons fournis sont neutralisés et ne chiffrent rien.</p>
+    <div class="files">
+      <a href="preuves/LISEZ-MOI_LYNX.txt" target="_blank">📄 LISEZ-MOI_LYNX.txt</a>
+      <a href="preuves/journal_evenements.log" target="_blank">📜 journal_evenements.log</a>
+      <a href="preuves/mail_facture.eml" download>✉️ mail_facture.eml</a>
+      <a href="preuves/lockbox_neutralise.js" target="_blank">🦠 lockbox_neutralise.js</a>
+      <a href="preuves/cle_maitre.txt" target="_blank">🔑 cle_maitre.txt</a>
+      <a href="preuves/chiffres/comptabilite_novembre.csv.lynx" download>🔒 comptabilite_novembre.csv.lynx</a>
+      <a href="preuves/chiffres/modele_facture.txt.lynx" download>🔒 modele_facture.txt.lynx</a>
+      <a href="preuves/chiffres/clients.csv.lynx" download>🔒 clients.csv.lynx</a>
+      <a href="preuves/chiffres/coffre_direction.txt.lynx" download>🔒 coffre_direction.txt.lynx</a>
+      <a href="preuves/sauvegarde/modele_facture.txt" target="_blank">💾 sauvegarde/modele_facture.txt</a>
+    </div>
+    <div class="progress"><div id="bar"></div></div>
+    <div class="mono" style="font-size:12px;color:var(--dim)" id="count">0 / 10 flags</div>
+  </section>
+
+  <div id="chapitres"></div>
+
+  <section class="chap">
+    <h2>Chapitre 5 <b>Le rapport d'incident</b></h2>
+    <div class="card final" id="card-f10">
+      <div class="head"><h3>Rédiger les conclusions</h3><span class="pts">300 pts</span></div>
+      <p>Le préfet, l'assureur et la direction attendent ton rapport. Réponds aux cinq questions : si tout est juste, le rapport est validé et le flag final apparaît.</p>
+      <label>1. Nom exact du fichier piégé reçu par e-mail</label>
+      <input type="text" id="q1" placeholder="nom.extension">
+      <label>2. Nom de domaine du serveur de commande (C2)</label>
+      <input type="text" id="q2" placeholder="exemple.tld">
+      <label>3. Horodatage Unix exact (UTC) du chiffrement du coffre de la direction</label>
+      <input type="text" id="q3" placeholder="17xxxxxxxx">
+      <label>4. Adresse de dépôt sur la plateforme d'échange où l'affilié a encaissé sa part</label>
+      <input type="text" id="q4" placeholder="bc1q...">
+      <label>5. Pseudonyme de l'affilié qui a mené l'attaque</label>
+      <input type="text" id="q5" placeholder="pseudo">
+      <div class="row"><button class="main" id="valider-rapport">Valider le rapport</button></div>
+      <div class="msg" id="msg-f10"></div>
+    </div>
+  </section>
+
+  <footer>
+    Rançon — CTF pédagogique de Benjamin · Entreprise, groupe et personnes fictifs · Aucun code malveillant fonctionnel<br>
+    <button class="reset" id="reset">Réinitialiser ma progression</button>
+  </footer>
+</main>
+
+<script src="assets/sha256.js"></script>
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

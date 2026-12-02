@@ -1,0 +1,17 @@
+body { margin: 0; background: #050505; color: #b8b8b8; font: 14px/1.6 "Courier New", monospace; }
+.wrap { max-width: 860px; margin: 0 auto; padding: 30px 20px; }
+.onion { color: #555; font-size: 12px; border: 1px solid #222; padding: 6px 10px; display: inline-block; }
+h1 { color: #e01b1b; letter-spacing: 12px; font-size: 44px; margin: 18px 0 0; text-shadow: 0 0 18px #7a0000; }
+.sub { color: #666; margin-bottom: 30px; }
+.victim { border: 1px solid #2a0a0a; background: #0d0606; padding: 14px 18px; margin: 14px 0; }
+.victim h3 { margin: 0; color: #ddd; }
+.victim .t { color: #e01b1b; float: right; }
+.victim.pub .t { color: #777; }
+.bar { height: 4px; background: #220; margin-top: 8px; }
+.bar div { height: 100%; background: #e01b1b; }
+.rules { color: #555; font-size: 12px; border-top: 1px solid #1a1a1a; margin-top: 40px; padding-top: 14px; }
+a { color: #888; }
+input { background: #0b0b0b; border: 1px solid #333; color: #ccc; padding: 8px; font-family: inherit; width: 260px; }
+button { background: #2a0606; border: 1px solid #5a1010; color: #ddd; padding: 8px 14px; cursor: pointer; font-family: inherit; }
+pre { white-space: pre-wrap; background: #0b0b0b; border: 1px solid #222; padding: 16px; color: #9fd49f; }
+.err { color: #e01b1b; }

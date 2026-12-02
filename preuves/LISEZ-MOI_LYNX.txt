@@ -1,0 +1,30 @@
+======================================================
+            !!! VOS FICHIERS ONT ÉTÉ CHIFFRÉS !!!
+                      -- L Y N X --
+======================================================
+
+Bonjour IMPRIMERIE DUVAL,
+
+Tous vos documents (devis, comptabilité, fichiers clients,
+coffre de la direction) ont été chiffrés avec un algorithme
+MILITAIRE. N'essayez pas de les récupérer vous-mêmes : vous
+allez les détruire.
+
+Nous avons aussi copié 14 Go de vos données. Si vous ne payez
+pas sous 72 heures, tout sera publié sur notre blog.
+
+Montant : 0,85 BTC
+Adresse : bc1q7fsuzya5337x4yjfqd5mjh7m9ul6cvnsfsc455
+
+Identifiant victime : LYNX-7Q3-DUVAL
+Clé de support (à nous envoyer) :
+UkFOQ09Oe24wdGVfZGVfcjRuYzBuX2x1ZX0=
+
+Votre clé personnelle chiffrée est dans le fichier cle_maitre.txt.
+Seule notre clé privée peut la lire.
+
+Contact : chat sur notre site (navigateur Tor), rubrique « Victimes ».
+
+ne contactez pas la police. ne contactez pas d'expert.
+il est trop tard.
+======================================================
