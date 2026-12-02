@@ -1,3 +1,6 @@
+site est en ligne sur https://vbenji23.github.io/rancon-ctf/
+
+
 # 🔒 Rançon — CTF d'analyse de ransomware
 
 > Vendredi, 7 h 52. Les fichiers de l'Imprimerie Duval sont chiffrés par le gang **LYNX**, qui réclame 0,85 BTC.
